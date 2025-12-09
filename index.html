@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monika Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Monika</h2>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="content">
+            <h1>Hello, I'm <span>Monika Bade</span></h1>
+            <p>Frontend Developer | Java | HTML | CSS</p>
+            <button onclick="window.location.href='#contact'">Hire Me</button>
+            <button onclick="window.open('https://drive.google.com/file/d/1oyjIpNrIxkSJSPLY8K2vebs-gxdmmPpC/view?usp=sharing','_blank')">Download CV</button>
+        </div>
+        <div class="hero-img">
+            <img src="profile img .png" alt="Profile Photo" />
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>Hello! I'm Monika Bade, a passionate Frontend Developer. I love building responsive and modern websites using HTML, CSS, and Java. I enjoy solving problems and creating interactive user experiences.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML</h3>
+                <div class="skill-bar"><div class="skill-level" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill">
+                <h3>CSS</h3>
+                <div class="skill-bar"><div class="skill-level" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill">
+                <h3>Java</h3>
+                <div class="skill-bar"><div class="skill-level" style="width: 80%;"></div></div>
+            </div>
+            <div class="skill">
+                <h3>MySQL</h3>
+                <div class="skill-bar"><div class="skill-level" style="width: 70%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <img src="lalit idli sacha makker.png" alt="Project Image">
+                <h3>Idli Sacha Makker</h3>
+                <p>Developed a Java program to count idlis in a rectangle area: calculated idli count, size of each idli, and rectangle dimensions using OOP concepts. Implemented classes and methods to manage the calculations efficiently.</p>
+                <button class="read-btn">Read More</button>
+            </div>
+            <div class="project-card">
+                <img src="word count project.png" alt="Project Image">
+                <h3>Word Count Using Collections</h3>
+                <p>Created a Java program to process a text file: removed special characters and stop words, and calculated word & character frequency using Java Collection Framework</p>
+                <button class="read-btn">Read More</button>
+            </div>
+            <div class="project-card">
+                <img src="coming soon project.png" alt="Project Image">
+                <h3>Coming Soon</h3>
+                <p>This project will be added soon. Stay tuned!</p>
+                <button class="read-btn">Read More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-form">
+            <form action="mailto:YOUR_EMAIL@GMAIL.COM" method="post" enctype="text/plain">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+<section id="newsletter" class="newsletter">
+    <h2 class="section-title">Subscribe to Newsletter</h2>
+    <p>Stay updated with latest news & projects!</p>
+    <div class="newsletter-box">
+        <input type="email" placeholder="Enter your email" required>
+        <button>Subscribe</button>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Monika Bade. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
